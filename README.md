@@ -1,4 +1,4 @@
-# US Census Bureau (us-census-bureau)
+# US Census Bureau
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,227 +66,195 @@
 
 The U.S. Census Bureau is the federal statistical agency responsible for producing data about the American people and economy. Established in 1902 and part of the U.S. Department of Commerce, the Bureau conducts the constitutionally mandated Decennial Census every ten years and dozens of ongoing surveys including the American Community Survey, Economic Census, Population Estimates, Current Population Survey, and Survey of Income and Program Participation. The Census Bureau exposes its statistics through the Census Data API (over 1,700 datasets), the Microdata API for PUMS tabulation, the TIGERweb geospatial REST services, and the Geocoding Services API — all free, requiring only a free API key for the data endpoints and released into the public domain under CC0.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/us-census-bureau/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/us-census-bureau/refs/heads/main/apis.yml)
+**Areas:** Government · Federal · Demographics · Statistics · Economics · Geospatial · Open Data · Public Sector · Government Data · Federal Government · Population
 
-## Scope
+## US Census Bureau on APIs.io
 
-- **Position:** Producing
-- **Access:** 3rd-Party
+Everything profiled for US Census Bureau is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/us-census-bureau/](https://apis.io/providers/us-census-bureau/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (21)
 
-- Government
-- Federal
-- Demographics
-- Statistics
-- Economics
-- Geospatial
-- Open Data
-- Public Sector
+- [US Census Bureau ACS API](https://apis.io/apis/us-census-bureau/us-census-bureau-acs-api/) — American Community Survey datasets (1-Year, Supplemental, 5-Year)
+- [US Census Bureau ACS PUMS API](https://apis.io/apis/us-census-bureau/us-census-bureau-acs-pums-api/) — ACS Public Use Microdata Sample (person and household)
+- [US Census Bureau Batch API](https://apis.io/apis/us-census-bureau/us-census-bureau-batch-api/) — Bulk geocoding (up to 10,000 records)
+- [US Census Bureau Catalog API](https://apis.io/apis/us-census-bureau/us-census-bureau-catalog-api/) — Service directory
+- [US Census Bureau CPS API](https://apis.io/apis/us-census-bureau/us-census-bureau-cps-api/) — Current Population Survey basic monthly and supplements
+- [US Census Bureau Current API](https://apis.io/apis/us-census-bureau/us-census-bureau-current-api/) — Current vintage TIGERweb services
+- [US Census Bureau Decennial API](https://apis.io/apis/us-census-bureau/us-census-bureau-decennial-api/) — Decennial Census of Population and Housing
+- [US Census Bureau Discovery API](https://apis.io/apis/us-census-bureau/us-census-bureau-discovery-api/) — Dataset discovery via the DCAT-compliant catalog
+- [US Census Bureau Economic API](https://apis.io/apis/us-census-bureau/us-census-bureau-economic-api/) — Economic Census, ABS, CBP, NES
+- [US Census Bureau Geographies API](https://apis.io/apis/us-census-bureau/us-census-bureau-geographies-api/) — Address to coordinates plus Census geographies
+- [US Census Bureau Locations API](https://apis.io/apis/us-census-bureau/us-census-bureau-locations-api/) — Address to coordinates
+- [US Census Bureau Metadata API](https://apis.io/apis/us-census-bureau/us-census-bureau-metadata-api/) — Per-dataset variables, groups, geographies, and examples
+- [US Census Bureau PEP API](https://apis.io/apis/us-census-bureau/us-census-bureau-pep-api/) — Population Estimates Program
+- [US Census Bureau Popclock API](https://apis.io/apis/us-census-bureau/us-census-bureau-popclock-api/) — The Popclock API from US Census Bureau — 2 operation(s) for popclock.
+- [US Census Bureau Pulse API](https://apis.io/apis/us-census-bureau/us-census-bureau-pulse-api/) — Household Pulse Survey near-real-time experimental data
+- [US Census Bureau SIPP API](https://apis.io/apis/us-census-bureau/us-census-bureau-sipp-api/) — Survey of Income and Program Participation panels
+- [US Census Bureau Census2010 API](https://apis.io/apis/us-census-bureau/us-census-bureau-census2010-api/) — The Census2010 API from US Census Bureau — 1 operation(s) for census2010.
+- [US Census Bureau Census2020 API](https://apis.io/apis/us-census-bureau/us-census-bureau-census2020-api/) — The Census2020 API from US Census Bureau — 1 operation(s) for census2020.
+- [TIGERweb GeoServices REST API](https://apis.io/apis/us-census-bureau/tigerweb-rest-api/) — The TIGERweb GeoServices REST API provides access to Census Bureau geographic data including boundaries for states, counties, census tracts, block groups,…
+- [Census Geocoding Services](https://apis.io/apis/us-census-bureau/geocoding-api/) — The Census Geocoding Services convert addresses to geographic coordinates and census geography identifiers. Supports both single-address lookups and batch…
+- [US Census Bureau Time Series API](https://apis.io/apis/us-census-bureau/us-census-bureau-time-series-api/) — The Time Series API from US Census Bureau — 7 operation(s) for time series.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-25
-- **Modified:** 2026-05-25
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### Census Data API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-Programmatic access to over 1,700 Census Bureau datasets including the American Community Survey (ACS), Decennial Census, Economic Census, Population Estimates, Annual Business Survey, County Business Patterns, Nonemployer Statistics, Household Pulse Survey, and more. All endpoints follow the pattern `/data/{vintage}/{dataset}` and return a 2D JSON array (header row + value rows). API key required via the `key` query parameter.
+- [Us Census Bureau Agentic Access](https://apis.io/agentic-access/us-census-bureau/us-census-bureau-agentic-access/)
 
-- **Human URL:** [https://www.census.gov/data/developers/data-sets.html](https://www.census.gov/data/developers/data-sets.html)
-- **Base URL:** `https://api.census.gov/data`
+#### JSON Schema (2)
 
-#### Tags
+The data models the API reads and writes.
 
-- Government
-- Demographics
-- Statistics
-- Open Data
+- [CensusDataRow](https://apis.io/schemas/us-census-bureau/census-data-row/)
+- [CensusDatasetMetadata](https://apis.io/schemas/us-census-bureau/census-dataset-metadata/)
 
-#### Properties
+#### JSON Structure (1)
 
-- [Documentation](https://www.census.gov/data/developers/data-sets.html)
-- [Documentation](https://www.census.gov/data/developers/guidance/api-user-guide.html)
-- [A P I Catalog](https://api.census.gov/data.json)
-- [Documentation](https://api.census.gov/data.html)
-- [OpenAPI](openapi/census-data-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/census-data-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/census-data-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/census-data-row-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/census-dataset-metadata-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/census-data-row-structure.json)
-- [JSON-LD](json-ld/us-census-bureau-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Example](examples/census-acs5-get-example.json)
-- [Example](examples/census-discovery-list-example.json)
-- [Spectral Rules](rules/census-data-api-rules.yml) — [Spectral](https://docs.stoplight.io/docs/spectral)
+Data models expressed in JSON Structure.
 
-### Census Microdata API
+- [Census Data Row Structure](https://apis.io/json-structure/us-census-bureau/census-data-row-structure/)
 
-Tabulate and query Public Use Microdata Sample (PUMS) records across the American Community Survey, Current Population Survey, and Survey of Income and Program Participation. Supports custom tabulations across record-level person and household data using the same `/data/{vintage}/{dataset}` endpoint family with PUMS-specific `tabulate=`, `show=`, and recoding parameters.
+#### JSON-LD (1)
 
-- **Human URL:** [https://www.census.gov/data/developers/guidance/microdata-api-user-guide.html](https://www.census.gov/data/developers/guidance/microdata-api-user-guide.html)
-- **Base URL:** `https://api.census.gov/data`
+Linked-data contexts for the provider's vocabulary.
 
-#### Tags
+- [Us Census Bureau Context](https://apis.io/jsonld/us-census-bureau/us-census-bureau-context/)
 
-- Government
-- Microdata
-- Statistics
-- PUMS
+#### Vocabulary (1)
 
-#### Properties
+The provider's domain terms, defined.
 
-- [Documentation](https://www.census.gov/data/developers/guidance/microdata-api-user-guide.html)
-- [OpenAPI](openapi/census-microdata-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/census-microdata-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/census-microdata-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Example](examples/census-pums-tabulate-example.json)
+- [Us Census Bureau Vocabulary](https://apis.io/vocabularies/us-census-bureau/us-census-bureau-vocabulary/)
 
-### TIGERweb REST Services
+#### Examples (4)
 
-ArcGIS REST services exposing the canonical Census TIGER/Line geographic boundary layers — states, counties, tracts, block groups, blocks, ZIP Code Tabulation Areas, congressional districts, school districts, Public Use Microdata Areas, urban areas, and more. Returns GeoJSON, Esri JSON, KML, and PBF. No API key required.
+Example requests and responses.
 
-- **Human URL:** [https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_apps.html](https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_apps.html)
-- **Base URL:** `https://tigerweb.geo.census.gov/arcgis/rest/services`
+- [Census Acs5 Get Example](https://apis.io/examples/us-census-bureau/census-acs5-get-example/)
+- [Census Discovery List Example](https://apis.io/examples/us-census-bureau/census-discovery-list-example/)
+- [Census Geocoder Onelineaddress Example](https://apis.io/examples/us-census-bureau/census-geocoder-onelineaddress-example/)
+- [Census Pums Tabulate Example](https://apis.io/examples/us-census-bureau/census-pums-tabulate-example/)
 
-#### Tags
+#### Collections (26)
 
-- Government
-- Geospatial
-- GIS
-- Boundaries
-- Mapping
+Postman and Open Collection request collections.
 
-#### Properties
+- [Business Dynamics Statistics API](https://apis.io/collections/us-census-bureau/open-census-bds-api/)
+- [Census Data API](https://apis.io/collections/us-census-bureau/open-census-data-api/)
+- [Census Geocoding Services API](https://apis.io/collections/us-census-bureau/open-census-geocoder-api/)
+- [International Trade API](https://apis.io/collections/us-census-bureau/open-census-international-trade-api/)
+- [Census Microdata API](https://apis.io/collections/us-census-bureau/open-census-microdata-api/)
+- [Population Clock API](https://apis.io/collections/us-census-bureau/open-census-population-clock-api/)
+- [TIGERweb REST Services](https://apis.io/collections/us-census-bureau/open-census-tigerweb-rest/)
+- [Business Dynamics Statistics 2010 API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-2010-api/)
+- [Business Dynamics Statistics 2010 2020 API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-2020-api/)
+- [Business Dynamics Statistics 2010 ACS API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-acs-api/)
+- [Business Dynamics Statistics 2010 ACS PUMS API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-acs-pums-api/)
+- [Business Dynamics Statistics 2010 Batch API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-batch-api/)
+- [Business Dynamics Statistics 2010 Catalog API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-catalog-api/)
+- [Business Dynamics Statistics 2010 CPS API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-cps-api/)
+- [Business Dynamics Statistics 2010 Current API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-current-api/)
+- [Business Dynamics Statistics 2010 Decennial API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-decennial-api/)
+- [Business Dynamics Statistics 2010 Discovery API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-discovery-api/)
+- [Business Dynamics Statistics 2010 Economic API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-economic-api/)
+- [Business Dynamics Statistics 2010 Geographies API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-geographies-api/)
+- [Business Dynamics Statistics 2010 Locations API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-locations-api/)
+- [Business Dynamics Statistics 2010 Metadata API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-metadata-api/)
+- [Business Dynamics Statistics 2010 PEP API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-pep-api/)
+- [Business Dynamics Statistics 2010 Popclock API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-popclock-api/)
+- [Business Dynamics Statistics 2010 Pulse API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-pulse-api/)
+- [Business Dynamics Statistics 2010 SIPP API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-sipp-api/)
+- …and 1 more published on APIs.io
 
-- [Documentation](https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_apps.html)
-- [Portal](https://tigerweb.geo.census.gov/arcgis/rest/services)
-- [OpenAPI](openapi/census-tigerweb-rest-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/census-tigerweb-rest.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/census-tigerweb-rest.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Governance rules (2)
 
-### Census Geocoding Services API
+Spectral rulesets for the provider's contracts.
 
-Free geocoding service that turns addresses into geographic coordinates and Census geographies (state, county, tract, block, congressional district, school district). Supports one-line address parsing, structured address parsing, address batch geocoding, coordinate reverse geocoding, and benchmark selection (current, 2020, 2010). No API key required.
+- [US Census Bureau — census data api rules](https://apis.io/rules/us-census-bureau/census-data-api-rules/)
+- [US Census Bureau — jsonschema rules](https://apis.io/rules/us-census-bureau/us-census-bureau-jsonschema-spectral-rules/)
 
-- **Human URL:** [https://geocoding.geo.census.gov/geocoder/](https://geocoding.geo.census.gov/geocoder/)
-- **Base URL:** `https://geocoding.geo.census.gov/geocoder`
+#### Security (2)
 
-#### Tags
+Authentication, trust centre, and vulnerability disclosure.
 
-- Government
-- Geocoding
-- Addresses
-- GIS
+- [Us Census Bureau Authentication](https://apis.io/security/us-census-bureau/us-census-bureau-authentication/)
+- [Us Census Bureau Domain Security](https://apis.io/security/us-census-bureau/us-census-bureau-domain-security/)
 
-#### Properties
+#### Rate limits (1)
 
-- [Portal](https://geocoding.geo.census.gov/geocoder/)
-- [Documentation](https://geocoding.geo.census.gov/geocoder/Geocoding_Services_API.html)
-- [OpenAPI](openapi/census-geocoder-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/census-geocoder-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/census-geocoder-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Example](examples/census-geocoder-onelineaddress-example.json)
+Published request limits.
 
-### Business Dynamics Statistics API
+- [Us Census Bureau Rate Limits](https://apis.io/rate-limits/us-census-bureau/us-census-bureau-rate-limits/)
 
-Time series API covering U.S. business establishment births, deaths, job creation, and job destruction from 1978 to the latest reference year. Supports breakdowns by firm age, firm size, sector, state, and metro area via the `/data/timeseries/bds` endpoint.
+## Where to find this API
 
-- **Human URL:** [https://www.census.gov/data/developers/data-sets/business-dynamics.html](https://www.census.gov/data/developers/data-sets/business-dynamics.html)
-- **Base URL:** `https://api.census.gov/data/timeseries/bds`
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-#### Tags
-
-- Government
-- Economics
-- Business
-- Employment
-
-#### Properties
-
-- [Documentation](https://www.census.gov/data/developers/data-sets/business-dynamics.html)
-- [OpenAPI](openapi/census-bds-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/census-bds-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/census-bds-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### International Trade API
-
-Monthly U.S. international goods trade — imports, exports, balance of trade, port-level shipments, HS-coded commodity flows, country-of-origin/destination — from 2010 to present. Endpoint family `/data/timeseries/intltrade/{exports|imports}/{hs|porths|stateports|...}`.
-
-- **Human URL:** [https://www.census.gov/data/developers/data-sets/international-trade.html](https://www.census.gov/data/developers/data-sets/international-trade.html)
-- **Base URL:** `https://api.census.gov/data/timeseries/intltrade`
-
-#### Tags
-
-- Government
-- Trade
-- Economics
-- Imports
-- Exports
-
-#### Properties
-
-- [Documentation](https://www.census.gov/data/developers/data-sets/international-trade.html)
-- [OpenAPI](openapi/census-international-trade-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/census-international-trade-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/census-international-trade-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Population Clock API
-
-JSON-feed driving the U.S. and world Population Clock — current population estimates plus estimated time intervals for births, deaths, and net international migration. Public, no key required.
-
-- **Human URL:** [https://www.census.gov/popclock/](https://www.census.gov/popclock/)
-- **Base URL:** `https://www.census.gov/popclock/data`
-
-#### Tags
-
-- Government
-- Demographics
-- Real Time
-
-#### Properties
-
-- [Portal](https://www.census.gov/popclock/)
-- [OpenAPI](openapi/census-population-clock-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/census-population-clock-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/census-population-clock-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [Portal](https://www.census.gov)
+- [Website](https://www.census.gov/)
 - [Documentation](https://www.census.gov/data/developers.html)
-- [Documentation](https://www.census.gov/data/developers/about.html)
-- [Documentation](https://www.census.gov/data/developers/guidance/api-user-guide.html)
-- [Documentation](https://www.census.gov/data/developers/guidance/microdata-api-user-guide.html)
-- [A P I Catalog](https://api.census.gov/data.json)
-- [Documentation](https://www.census.gov/data/developers/updates/new-discovery-tool.html)
-- [Sign Up](https://api.census.gov/data/key_signup.html)
-- [Sign Up](https://www.census.gov/data/developers/api-key.html)
-- [Terms of Service](https://www.census.gov/data/developers/about/terms-of-service.html)
-- [Privacy Policy](https://www.census.gov/about/policies/privacy.html)
-- [Blog](https://www.census.gov/newsroom/blogs/director.html)
-- [Changelog](https://www.census.gov/data/developers/updates.html)
-- [GitHub Organization](https://github.com/uscensusbureau)
-- [SDK](https://github.com/uscensusbureau/citysdk)
-- [Tool](https://github.com/uscensusbureau/us-census-bureau-data-api-mcp)
-- [Tool](https://api.census.gov/data.html)
-- [Documentation](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html)
-- [Documentation](https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_apps.html)
-- [Documentation](https://geocoding.geo.census.gov/geocoder/)
-- [Documentation](https://data.census.gov)
-- [Forum](https://www.data.gov/)
-- [Documentation](https://catalog.data.gov/organization/census-gov)
 - [Support](https://ask.census.gov)
-- [Contact Form](https://ask.census.gov/prweb/PRServletCustom/app/ECORRAsk/YACFBFye-rFIz_FoGtyvDRUGg1Uzu5Mn*/!STANDARD)
-- [Email](mailto:cnmp.developers.list@census.gov)
-- [License](https://creativecommons.org/publicdomain/zero/1.0/)
-- [Rate Limits](rate-limits/us-census-bureau-rate-limits.yml)
-- [Features](undefined)
+- [Changelog](https://www.census.gov/data/developers/updates.html)
+- [Blog](https://www.census.gov/newsroom/blogs/director.html)
+- [Terms of service](https://www.census.gov/data/developers/about/terms-of-service.html)
+- [Privacy policy](https://www.census.gov/about/policies/privacy.html)
+- [GitHub](https://github.com/uscensusbureau)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** info@apievangelist.com
-**URL:** https://apievangelist.com
+**Kin Score 45.3** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 82.1 |
+| Contract quality | 60.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 34.2 |
+
+**Agent readiness 24.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 24.5** — Government & Public Sector
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/us-census-bureau/](https://apis.io/providers/us-census-bureau/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for US Census Bureau: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/us-census-bureau/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
