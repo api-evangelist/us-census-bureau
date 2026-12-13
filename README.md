@@ -94,7 +94,7 @@ Everything profiled for US Census Bureau is published on APIs.io rather than in 
 - [US Census Bureau Census2020 API](https://apis.io/apis/us-census-bureau/us-census-bureau-census2020-api/) — The Census2020 API from US Census Bureau — 1 operation(s) for census2020.
 - [TIGERweb GeoServices REST API](https://apis.io/apis/us-census-bureau/tigerweb-rest-api/) — The TIGERweb GeoServices REST API provides access to Census Bureau geographic data including boundaries for states, counties, census tracts, block groups,…
 - [Census Geocoding Services](https://apis.io/apis/us-census-bureau/geocoding-api/) — The Census Geocoding Services convert addresses to geographic coordinates and census geography identifiers. Supports both single-address lookups and batch…
-- [US Census Bureau Time Series API](https://apis.io/apis/us-census-bureau/us-census-bureau-time-series-api/) — The Time Series API from US Census Bureau — 7 operation(s) for time series.
+- [US Census Bureau Time Series API](https://apis.io/apis/us-census-bureau/us-census-bureau-time-series-api/) — The Time Series API from US Census Bureau, for time series.
 
 ### Published properties
 
@@ -104,14 +104,15 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Us Census Bureau Agentic Access](https://apis.io/agentic-access/us-census-bureau/us-census-bureau-agentic-access/)
+- [US Census Bureau Agentic Access](https://apis.io/agentic-access/us-census-bureau/us-census-bureau-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (3)
 
 The data models the API reads and writes.
 
 - [CensusDataRow](https://apis.io/schemas/us-census-bureau/census-data-row/)
 - [CensusDatasetMetadata](https://apis.io/schemas/us-census-bureau/census-dataset-metadata/)
+- [DataMatrix](https://apis.io/schemas/us-census-bureau/us-census-bureau-data-matrix/)
 
 #### JSON Structure (1)
 
@@ -171,25 +172,26 @@ Postman and Open Collection request collections.
 - [Business Dynamics Statistics 2010 SIPP API](https://apis.io/collections/us-census-bureau/open-us-census-bureau-sipp-api/)
 - …and 1 more published on APIs.io
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [US Census Bureau — census data api rules](https://apis.io/rules/us-census-bureau/census-data-api-rules/)
 - [US Census Bureau — jsonschema rules](https://apis.io/rules/us-census-bureau/us-census-bureau-jsonschema-spectral-rules/)
+- [US Census Bureau API Rules](https://apis.io/rules/us-census-bureau/us-census-bureau-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Us Census Bureau Authentication](https://apis.io/security/us-census-bureau/us-census-bureau-authentication/)
-- [Us Census Bureau Domain Security](https://apis.io/security/us-census-bureau/us-census-bureau-domain-security/)
+- [US Census Bureau Authentication](https://apis.io/security/us-census-bureau/us-census-bureau-authentication/)
+- [US Census Bureau Domain Security](https://apis.io/security/us-census-bureau/us-census-bureau-domain-security/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Us Census Bureau Rate Limits](https://apis.io/rate-limits/us-census-bureau/us-census-bureau-rate-limits/)
+- [US Census Bureau Rate Limits](https://apis.io/rate-limits/us-census-bureau/us-census-bureau-rate-limits/)
 
 ## Where to find this API
 
@@ -197,6 +199,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.census.gov/)
 - [Documentation](https://www.census.gov/data/developers.html)
+- [Getting started](https://www.census.gov/data/what-is-data-census-gov/guidance-for-data-users/getting-started.html)
+- [API reference](https://www.census.gov/library/reference/code-lists/ansi.html)
 - [Support](https://ask.census.gov)
 - [Changelog](https://www.census.gov/data/developers/updates.html)
 - [Blog](https://www.census.gov/newsroom/blogs/director.html)
@@ -206,18 +210,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 46.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 82.1 |
-| Contract quality | 60.9 |
+| Contract quality | 69.1 |
 | Contract governance | 13.6 |
-| Operational transparency | 26.3 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 34.2 |
+| Access clarity | 36.2 |
 
-**Agent readiness 24.5** — agent-aware
+**Agent readiness 27.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -228,7 +232,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | documented (partial credit) |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -242,8 +246,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Government & Public Sector
+**Regulatory alignment 18.6** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/us-census-bureau/](https://apis.io/providers/us-census-bureau/).
 
